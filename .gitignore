@@ -1,0 +1,47 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs & temp files
+*.log
+*.pot
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === PyCharm / JetBrains ===
+.idea/
+*.iml
+
+# === Project-specific (edit these for your case) ===
+# Example: ignore only contents, not folder itself
+data/*
+!data/.gitkeep
+
+notebooks/*
+!notebooks/my_work/
+
+# Ignore uploads & cache
+uploads/
+cache/
